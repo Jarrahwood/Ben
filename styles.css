@@ -33,7 +33,7 @@ a {
 }
 
 .top {
-  position: fixed;
+  position: absolute;
   inset: 0 0 auto;
   z-index: 20;
   display: flex;
@@ -41,8 +41,13 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: max(0.85rem, env(safe-area-inset-top)) 1.25rem 0.85rem;
-  background: linear-gradient(180deg, rgba(7, 7, 7, 0.72), rgba(7, 7, 7, 0));
+  background: linear-gradient(180deg, rgba(7, 7, 7, 0.55), rgba(7, 7, 7, 0));
   color: var(--ink);
+  pointer-events: none;
+}
+
+.top a {
+  pointer-events: auto;
 }
 
 .mark {
